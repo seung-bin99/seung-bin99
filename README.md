@@ -43,6 +43,10 @@
 
 
 # 📌Projects
+- 이상신호 감지 기반 비정상 작동 진단 AI 모델 개발 - 35th / 493team
+  * 2025.09 ~ 2025.09
+  * 스마트 해운물류 x AI 미션 챌린지
+    
 - RAG 기반 제품 추천 추천시스템 개발
   * 2024.08 ~ 2024.12
   * [project link](https://github.com/seung-bin99/RAG-Product-Recommendation-system)
